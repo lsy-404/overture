@@ -143,7 +143,7 @@ code {
   margin-bottom: 18px;
 }
 
-.field label {
+.field label:not(.fluent-checkbox) {
   display: block;
   font-weight: 600;
   font-size: 0.9rem;
@@ -151,7 +151,7 @@ code {
   color: var(--text-primary);
 }
 
-.field input,
+.field input:not(.fluent-checkbox__input),
 .field select {
   width: 100%;
   padding: 9px 11px;
@@ -163,19 +163,19 @@ code {
   transition: border-color var(--fluent-fast) var(--fluent-ease), background var(--fluent-fast);
 }
 
-.field input:hover,
+.field input:not(.fluent-checkbox__input):hover,
 .field select:hover {
   background: var(--ctrl-fill-secondary);
 }
 
-.field input:focus,
+.field input:not(.fluent-checkbox__input):focus,
 .field select:focus {
   outline: none;
   border-bottom-color: var(--accent-base);
   background: var(--ctrl-fill-input-active);
 }
 
-.field input:disabled,
+.field input:not(.fluent-checkbox__input):disabled,
 .field select:disabled {
   background: var(--ctrl-fill-disabled);
   color: var(--text-disabled);
