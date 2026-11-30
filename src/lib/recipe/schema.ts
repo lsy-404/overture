@@ -565,6 +565,24 @@ function worker(errors: Errors, path: string, value: unknown): RecipeWorker | un
   if (!raw) return undefined;
   const defaultName = matching(errors, `${path}.defaultName`, raw.defaultName, RECIPE_LIMITS.namePattern, true);
   const module = packagePath(errors, `${path}.module`, raw.module, true);
+  const wasmModules =
+    raw.wasmModules === undefined
+      ? undefined
+      : items(errors, `${path}.wasmModules`, raw.wasmModules, RECIPE_LIMITS.maxWasmModules, true, (entry, itemPath) => {
+          const file = packagePath(errors, itemPath, entry, true);
+          if (file !== undefined && !file.endsWith(".wasm")) {
+            errors.add(itemPath, "must end in .wasm");
+            return undefined;
+          }
+          return file;
+        });
+  if (Array.isArray(raw.wasmModules) && raw.wasmModules.length === 0) {
+    errors.add(`${path}.wasmModules`, "must contain at least one module");
+  }
+  if (wasmModules) {
+    requireUnique(errors, `${path}.wasmModules`, wasmModules, (entry) => entry, "WebAssembly module");
+    if (module && wasmModules.includes(module)) errors.add(`${path}.wasmModules`, "must not include worker.module");
+  }
   const assetsManifest =
     raw.assetsManifest === undefined ? undefined : packagePath(errors, `${path}.assetsManifest`, raw.assetsManifest, true);
   const assetsDir = raw.assetsDir === undefined ? undefined : packagePath(errors, `${path}.assetsDir`, raw.assetsDir, true);
@@ -640,6 +658,7 @@ function worker(errors: Errors, path: string, value: unknown): RecipeWorker | un
   return {
     defaultName,
     module,
+    ...(wasmModules === undefined ? {} : { wasmModules }),
     ...(assetsManifest === undefined ? {} : { assetsManifest }),
     ...(assetsDir === undefined ? {} : { assetsDir }),
     ...(assetHeaders === undefined ? {} : { assetHeaders }),

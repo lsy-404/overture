@@ -39,6 +39,8 @@ export interface UploadVersionInput {
   /** Package-relative path of the ESM entry, used verbatim as the module name. */
   workerModule: string;
   workerBytes: Uint8Array;
+  /** WebAssembly modules uploaded beside the entry, each named by its package-relative path. */
+  wasmModules?: Array<{ name: string; bytes: Uint8Array }>;
   /** Built by buildBindings — this function never invents one. */
   bindings: Binding[];
   /** Container class names to declare, empty when the script has none. */
@@ -104,6 +106,9 @@ export async function uploadWorkerVersion(input: UploadVersionInput, signal?: Ab
     new Blob([input.workerBytes.buffer as ArrayBuffer], { type: "application/javascript+module" }),
     input.workerModule,
   );
+  for (const wasm of input.wasmModules || []) {
+    form.append(wasm.name, new Blob([wasm.bytes.buffer as ArrayBuffer], { type: "application/wasm" }), wasm.name);
+  }
 
   const path = `/accounts/${input.accountId}/workers/scripts/${encodeURIComponent(input.script)}`;
   if (input.mode !== "fresh") {

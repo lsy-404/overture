@@ -209,6 +209,8 @@ export interface RecipeWorker {
   defaultName: string;
   /** Package-relative path of the ESM entry module. */
   module: string;
+  /** Package-relative `.wasm` files uploaded beside the entry; each path is its module name. */
+  wasmModules?: string[];
   /** Package-relative path of the Cloudflare assets manifest, if the app ships static assets. */
   assetsManifest?: string;
   /** Package-relative directory holding those assets. Defaults to "assets". */
@@ -401,6 +403,7 @@ export const RECIPE_LIMITS = {
   maxHostSecrets: 8,
   maxContainers: 4,
   maxDurableObjects: 16,
+  maxWasmModules: 16,
   maxRunWorkerFirst: 32,
   maxDoneLinks: 8,
   /** Per resource, for the match declaration. */

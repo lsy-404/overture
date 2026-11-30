@@ -116,5 +116,9 @@ export async function loadDataPackage(
   const scriptPath = recipe.script || DEFAULT_SCRIPT;
   const script = decodeUtf8(readFile(files, scriptPath, RECIPE_LIMITS.maxScriptBytes, "recipe script"), "recipe script");
 
+  for (const path of [recipe.worker.module, ...(recipe.worker.wasmModules || [])]) {
+    if (!files.has(path)) throw new Error(`Install data package is missing the Worker module (${path})`);
+  }
+
   return { files, script };
 }

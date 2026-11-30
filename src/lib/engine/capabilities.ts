@@ -428,6 +428,7 @@ export function createCapabilityHost(input: CapabilityInput): CapabilityHost {
         script,
         workerModule: recipe.worker.module,
         workerBytes: fileBytes(recipe.worker.module),
+        wasmModules: (recipe.worker.wasmModules || []).map((name) => ({ name, bytes: fileBytes(name) })),
         bindings: buildBindings({ recipe, mode, resourceIds, resourceNames, vars, declareContainers: target.declareContainers }),
         containers: target.declareContainers,
         durableObjects: recipe.worker.durableObjects,

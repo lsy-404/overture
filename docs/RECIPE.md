@@ -112,6 +112,7 @@ before anything is downloaded.
   "worker": {
     "defaultName": "edgesonic",
     "module": "worker/index.js",
+    "wasmModules": ["worker/index_bg.wasm"],
     "assetsManifest": "assets-manifest.json",
     "assetsDir": "assets",
     "assetHeaders": "assets/_headers",
@@ -252,10 +253,17 @@ Cloudflare performs this sequence non-transactionally: a later image-pull or rol
 ```
 recipe.js              required — ESM module exporting deploy(ctx)
 worker/index.js        the Worker's ESM entry
+worker/*.wasm          WebAssembly modules the entry imports, if any
 assets-manifest.json   Cloudflare asset manifest, if the app ships static assets
 assets/**              those assets, plus an optional assets/_headers
 migrations/*.sql       whatever SQL recipe.js runs
 ```
+
+`worker.wasmModules` (optional, 1 to 16 unique paths ending in `.wasm`, none equal to `worker.module`) lists
+WebAssembly modules uploaded next to the entry as `application/wasm` parts. A module's name is its
+package-relative path verbatim, so the entry's relative import must resolve to that path: an entry
+`worker/index.js` that imports `./index_bg.wasm` needs `worker/index_bg.wasm` declared. A declared file
+missing from the package fails the run before anything is created.
 
 `recipe.js` is the only fixed name; everything else is named by `overture.json`. Paths are
 package-relative and may not escape the package. The archive's digest must match `package.sha256`.
