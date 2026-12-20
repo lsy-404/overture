@@ -4,7 +4,7 @@
   "type": "module",
   "private": true,
   "repository": "https://github.com/lsy-404/overture",
-  "license": "AGPL-3.0-or-later",
+  "license": "SEE LICENSE IN LICENSE",
   "scripts": {
     "dev": "vite",
     "dev:worker": "wrangler dev",
