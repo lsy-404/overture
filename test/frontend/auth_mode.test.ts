@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // Two ways a deployment can authenticate — oauth and auto — chosen on a
 // selector page that exists only when a recipe declares more than one and

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 import { hasPaidSubscription, verifyAccount, type CredentialCheck } from "../../src/lib/cf/verify";
 import type { Recipe } from "../../src/lib/recipe/types";

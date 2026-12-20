@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // index.html's own CSP is a second, independent policy the sandboxed recipe
 // frame's srcdoc document has to satisfy too — verified in a real browser

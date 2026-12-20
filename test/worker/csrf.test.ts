@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // worker/csrf.ts's gate: the custom header is mandatory for every method;
 // Origin remains mandatory for writes and must match when supplied, while a

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // Renders a package's own terms/licence text — written by whoever published
 // the source repository, not by Overture. Trusted enough to run its recipe.js

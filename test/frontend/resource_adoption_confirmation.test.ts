@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 //
 // A selected existing resource can be an old database, bucket, or namespace
 // with data the app will be able to change. Its approval must therefore name

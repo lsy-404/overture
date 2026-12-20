@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // The 9-step order (tos, repository, license, authMethod, authorize, target,
 // confirm, deploy, done) is a contract between src/stores/wizard.ts's STEPS

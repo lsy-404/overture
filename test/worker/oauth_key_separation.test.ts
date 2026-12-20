@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // One secret keys both cookies, so the only thing keeping the state key from
 // standing in for the session key is the HKDF label each is derived under.

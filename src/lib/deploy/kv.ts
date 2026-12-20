@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // Checked against the Cloudflare API reference: GET
 // /accounts/{id}/storage/kv/namespaces takes `page`/`per_page` and returns

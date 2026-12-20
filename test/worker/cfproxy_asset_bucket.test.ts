@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // Exercise the base64 multipart size expected from a CASSIE-sized asset bucket.
 import app from "../../worker/index";

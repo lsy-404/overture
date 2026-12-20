@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 interface Env {
   /** Built SPA (dist/), bound via [assets] in wrangler.toml. */

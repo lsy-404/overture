@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // The script that runs inside the sandbox frame, shipped as source text rather
 // than as a module of this app: the frame has an opaque origin and loads

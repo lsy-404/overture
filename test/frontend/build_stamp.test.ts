@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // The footer's build identity is substituted at build time, so a mistake there
 // is invisible to every other test: the app still compiles and runs, it just

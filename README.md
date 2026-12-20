@@ -87,6 +87,6 @@ That said, **a whitelisted package can still do whatever its recipe declares wit
 
 ## Licence
 
-[AGPLNC-1.0](LICENSE)
+[AGPL-3.0 NC](LICENSE)
 
 The browser UI uses the Apache-2.0 Platform Kit Fluent package.

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // The relay's second gate. It must stay an exact method-plus-shape match: a
 // prefix match, or one extra segment slipping through, turns the relay into a

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // The shape of `overture.json`, the install configuration — the small release
 // asset that turns a repository into something this wizard can deploy.

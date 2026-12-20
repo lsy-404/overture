@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // worker/oauthHandlers.ts's POST /oauth/revoke, mode-branched: oauth revokes
 // upstream through the OAuth client (best-effort); auto never calls Cloudflare

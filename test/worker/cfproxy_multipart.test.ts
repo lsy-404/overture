@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // A browser Worker upload crosses two fetch boundaries: FormData serializes it
 // for the same-origin relay, then cfProxy forwards those exact bytes upstream.

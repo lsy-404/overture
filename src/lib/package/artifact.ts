@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // The install data package, `overture.tar.gz` — megabytes, fetched only once
 // the user presses deploy. Its digest is checked against `recipe.package.sha256`

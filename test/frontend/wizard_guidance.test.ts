@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // What the wizard must keep telling the user: which authority a package is
 // asking for, and what turning the source allowlist off means. Guarded at the

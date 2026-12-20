@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // worker/authToken.ts's POST /auth/token, exercised through the real app so
 // csrfGate and route registration (worker/index.ts) are covered along with

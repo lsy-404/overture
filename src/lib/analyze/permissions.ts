@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // What an API token has to carry for each relay endpoint, taken from
 // Cloudflare's own API schema rather than from a recipe's say-so.

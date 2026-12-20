@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // api.github.com sends CORS headers, so listing releases happens straight from
 // the browser and bills the visitor's own rate limit. Only the asset bytes go

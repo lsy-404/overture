@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 //
 // Administrator credentials are initial values for a new Worker, but an
 // overwrite changes them only after the operator explicitly requests a reset.

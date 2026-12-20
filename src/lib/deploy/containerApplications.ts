@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 //
 // A container image reference is package configuration, not browser input and
 // never a sandbox value. Cloudflare pulls the reviewed public Docker Hub image;

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // POST /auth/token accepts a Cloudflare API token the visitor pasted in —
 // their own long-lived credential, expected to carry exactly the permission

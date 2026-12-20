@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // Auto mode's one job: get the user to a Cloudflare token-creation form that
 // is already filled in correctly, and name plainly what it fills in when that

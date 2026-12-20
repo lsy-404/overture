@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // Web-standard crypto helpers. Used for package integrity and to back the
 // `crypto.*` capability a recipe calls when it needs a generated secret.

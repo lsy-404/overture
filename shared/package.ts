@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPLNC-1.0
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
 
 // What a deployable release looks like. Shared by the SPA (which lists releases
 // straight from api.github.com, billing the visitor's own rate limit) and the
