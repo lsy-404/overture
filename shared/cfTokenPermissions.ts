@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 //
 // Regenerate: curl -s https://dash.cloudflare.com/assets/cf-common.<hash>.js and extract the
 //   /"api_tokens\.permission_([a-z0-9_]+)"\s*:\s*`([^`]*)`/ pairs. These are Cloudflare's own

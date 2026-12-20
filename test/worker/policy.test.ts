@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // worker/policy.ts's GET /policy, exercised through the real app: the
 // allowlist fields still come straight from shared/policy.ts's

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // Every Cloudflare call goes through this deployment's own Worker routes
 // (`/cf/*`, `/r2/verify-keys`, `/github/release-asset`): api.cloudflare.com

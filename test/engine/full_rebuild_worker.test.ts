@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 import { createCapabilityHost } from "../../src/lib/engine/capabilities";
 import type { Recipe } from "../../src/lib/recipe/types";

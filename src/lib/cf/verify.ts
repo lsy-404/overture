@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The authorize page as a checklist rather than a first-failure stop: a
 // half-satisfied account should tell the user exactly which row to go back

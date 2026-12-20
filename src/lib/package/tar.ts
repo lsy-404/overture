@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // Gzip + tar reader built on DecompressionStream. The archive is third-party
 // data, so both the expanded size and the entry count are capped, and an entry

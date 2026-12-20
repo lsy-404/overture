@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // Read-only: the policy is computed from the Worker's own vars on every
 // request. Nothing is stored, nothing is written, and there is no admin

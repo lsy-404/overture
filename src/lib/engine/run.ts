@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // One deployment, end to end: assemble what the sandbox is allowed to know, let
 // the package's recipe.js drive its own checklist, then do the two things a

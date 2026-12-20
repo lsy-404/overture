@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The ov_state cookie the /oauth/authorize route actually emits. A sibling host
 // on the same registrable domain must not be able to toss this cookie up to the

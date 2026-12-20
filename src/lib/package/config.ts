@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The install configuration, `overture.json` — small, and fetched as soon as a
 // version is picked, so terms, licence and the permission table can render

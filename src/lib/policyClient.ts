@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The policy page's view of the Worker's /policy route. The Worker holds no
 // state to authenticate against — the policy is read straight from its own

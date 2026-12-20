@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 import { reconcileContainerApplications, validateContainerPlan } from "../../src/lib/deploy/containerApplications";
 import type { DeployTarget } from "../../src/lib/deploy/types";

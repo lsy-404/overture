@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 //
 // Host credentials may survive a page reload within one browser tab, but never
 // survive an explicit credential clear or leave sessionStorage.

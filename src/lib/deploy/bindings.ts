@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The host builds the Worker's binding set, never the recipe's script: a script
 // can ask for a resource its recipe declared and nothing else, so nothing it

@@ -1,4 +1,4 @@
-<!-- SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC -->
+<!-- SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS -->
 <script setup lang="ts">
 import { computed, ref, watch, type Component } from "vue";
 import { usePolicy } from "./stores/policy";

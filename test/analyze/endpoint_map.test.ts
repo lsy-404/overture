@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The analyser tells a user which Cloudflare endpoints a package can reach and
 // what permission that needs. Three tables have to agree for that to be true —

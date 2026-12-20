@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 import { hostEndpointsFor } from "../../src/lib/analyze/endpoints";
 import { scopesForEndpoints, tokenPermissionsForEndpoints } from "../../src/lib/analyze/permissions";

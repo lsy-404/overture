@@ -87,6 +87,6 @@ Overture 的设计目标是最小化被攻击包造成的影响：
 
 ## 许可证
 
-[AGPL-3.0 NC](LICENSE)
+[AGPL-3.0 under Responsible Source](LICENSE)
 
 浏览器 UI 使用了来自 [WinUIonWeb](https://github.com/Furry-Xiyi/WinUIonWeb) 的组件（GPL-3.0）。详见 [`src/vendor/winui/NOTICE.md`](src/vendor/winui/NOTICE.md)。

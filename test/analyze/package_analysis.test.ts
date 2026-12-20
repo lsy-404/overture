@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The analyser's report is shown to someone deciding whether to point a
 // stranger's code at their own Cloudflare account, so both directions are

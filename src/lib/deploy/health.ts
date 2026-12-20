@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // A just-deployed Worker is a different origin that sends no CORS headers, and
 // the relay is not a general-purpose proxy, so a `cors` fetch would reject

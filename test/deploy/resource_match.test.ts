@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // What this decides is which database a deployment writes into, so the order of
 // the rules is the whole point: exact before pattern, declaration order within

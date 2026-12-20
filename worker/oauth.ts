@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // Pure functions only: no fetch, no Cloudflare calls, no Hono Context. Two
 // cookies live here — ov_state (short-lived, HMAC-signed, carries the

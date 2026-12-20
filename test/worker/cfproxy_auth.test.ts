@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // worker/cfProxy.ts's two auth paths: the ov_session-backed default (the
 // selected account must match the accounts/{id} segment; a caller-supplied

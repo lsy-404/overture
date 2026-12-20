@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The one __Host-ov_session name, cookie options, and read/reseal logic every
 // route shares, regardless of which of the two auth modes filled it:

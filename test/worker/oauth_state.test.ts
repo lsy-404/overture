@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // worker/oauth.ts's ov_state cookie: CSPRNG nonce generation, HMAC sign/verify
 // (tamper and cross-secret rejection, expiry), scope-parameter validation,

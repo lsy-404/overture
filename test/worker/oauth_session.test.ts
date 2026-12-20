@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // worker/oauth.ts's ov_session cookie: AES-GCM encrypt/decrypt round trip,
 // rejection under the wrong key, rejection of tampered ciphertext (GCM's own

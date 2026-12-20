@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 import { CfApiError, callCfJson, callCfMultipart, callCfMultipartBearer, callCfNoContent } from "../../src/lib/relay";
 import { CF_UPSTREAM_STATUS_HEADER } from "../../shared/cfRelay";

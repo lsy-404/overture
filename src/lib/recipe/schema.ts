@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The trust boundary. `recipe.json` is JSON from a third-party repository, and
 // everything downstream — the permission table, the capability gate, the

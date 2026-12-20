@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The operator's deploy policy: which repositories this deployment of Overture
 // is willing to fetch a package from. Shared by the policy page and the Worker

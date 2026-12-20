@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // `?src=` and a release body are both attacker-controlled text. These two
 // modules decide which repository a package may come from and which URL may be

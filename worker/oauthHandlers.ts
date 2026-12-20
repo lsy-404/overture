@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The four OAuth routes. worker/oauth.ts holds the crypto and cookie shapes;
 // this file is the network calls to Cloudflare and the Hono wiring around

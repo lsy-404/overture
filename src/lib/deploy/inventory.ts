@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // What the account already holds, read before anything is provisioned: the
 // options page needs it to warn about a name collision, and the engine needs the

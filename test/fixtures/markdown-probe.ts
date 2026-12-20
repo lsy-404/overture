@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // See markdown-probe.html. renderMarkdown() is the only place in the app that
 // touches v-html, and its input is a recipe author's own text — trusted enough

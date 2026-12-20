@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 import { FIXED_AUTHORIZATION_DISPLAY_ROWS, deploymentAuthorizationDisplayRows } from "../../src/lib/analyze/authorizationDisplay";
 import { hostEndpointsFor } from "../../src/lib/analyze/endpoints";

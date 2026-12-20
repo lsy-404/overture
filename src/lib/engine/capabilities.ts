@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // Where a permitted capability call turns into real work. The sandbox host has
 // already checked that the method exists and that recipe.json declared its

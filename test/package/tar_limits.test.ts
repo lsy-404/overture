@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 import { gzipSync } from "node:zlib";
 import { unpackArtifact } from "../../src/lib/package/tar";

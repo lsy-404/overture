@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // Release asset download host does not send CORS headers, so the bytes come
 // through here. Two independent checks keep this from being an open fetcher: the

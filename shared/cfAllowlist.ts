@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The table below is the second of the two gates a Cloudflare call passes (the
 // first being the recipe's declared capabilities). CONTRACT.md §2 records what

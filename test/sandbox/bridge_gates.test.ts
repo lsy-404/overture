@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The capability gate is the whole security boundary around a package's
 // recipe.js. A method the host routes without a gate entry, or a credential

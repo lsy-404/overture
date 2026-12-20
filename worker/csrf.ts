@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The gate every route that reads or writes ov_session sits behind, GET
 // included: an operator can self-host Overture on the same eTLD+1 as the

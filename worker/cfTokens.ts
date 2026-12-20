@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // Cloudflare's Account API Tokens surface (`/accounts/{id}/tokens/*`) — a
 // different namespace from both the dotted OAuth scopes (shared/oauthScopes.ts)

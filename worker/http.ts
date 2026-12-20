@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // The SPA and this Worker are always the same origin — there is no separately
 // hosted frontend fork to grant cross-origin access to, so there is no CORS

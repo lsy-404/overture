@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: LicenseRef-AGPL-3.0-NC
+// SPDX-License-Identifier: LicenseRef-AGPL-3.0-under-RS
 
 // recipe.json arrives from a third-party repository, so the validator is the
 // only thing standing between a crafted package and the wizard. Every check
